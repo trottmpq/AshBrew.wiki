@@ -5,7 +5,8 @@ A quick list for what to do on brew day.
 * Weigh ingredients
 * Fill Hot Liquor Tank with water
 * Water treatment
-* Heat strike water
+* Boil strike water to sterilise
+* Test we can hold strike water at a target temp
 * Transfer strike water to Mash Tun
 * Refill HTL
 * Wait until temperatures stabilise
@@ -17,7 +18,7 @@ A quick list for what to do on brew day.
 * Sparge - HTL -> MT -> Boiler
 * Boil
 * Add hops at correct points
-* Whirfloc tablet at end
+* Whirfloc tablet at the end
 * Chill - It should take approximately 15 minutes to chill 12 gallons of wort.  
 * Ferment
 * Clean
